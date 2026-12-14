@@ -488,6 +488,27 @@ a.usr:hover .usl{color:var(--ink);text-decoration:underline;text-underline-offse
 @media(max-width:860px){.uscore{grid-template-columns:minmax(0,1fr);gap:22px;padding:22px 18px}.usr{grid-template-columns:minmax(0,1fr) 2.4em;row-gap:5px}.usr .ust{grid-column:1/-1;grid-row:2}.usr .usn{grid-row:1;grid-column:2}}
 @media (prefers-reduced-motion:reduce){.usg .fg,.ust b{transition:none}}
 @media print{.uscore .ust b{width:var(--w)}.uscore .usg .fg{stroke-dashoffset:calc(326.7 - 326.7 * var(--p) / 100)}}
+/* stage problem summary tables */
+.fsum{margin:28px 0 36px;border-top:2px solid var(--ink)}
+.fs-st{display:grid;grid-template-columns:210px minmax(0,1fr);gap:32px;padding:26px 0;border-bottom:1px solid var(--line)}
+.fs-h{display:block;text-decoration:none;color:var(--ink)}
+.fs-h small{display:block;font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.06em}
+.fs-h b{display:block;font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1.15;margin:4px 0 8px}
+.fs-h span{display:block;font-size:14px;color:var(--body);line-height:1.6}
+.fs-h em{display:inline-block;margin-top:14px;font-style:normal;font-size:12.5px;font-weight:700;background:var(--lime);padding:3px 8px}
+.fs-h:hover em{background:var(--ink);color:#fff}
+.fs-t{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--card)}
+.fs-t thead th{font-size:11.5px;font-weight:600;color:var(--sub);letter-spacing:.08em;text-align:left;padding:10px 14px;border-bottom:1.5px solid var(--ink)}
+.fs-t tbody th{width:170px;text-align:left;vertical-align:top;font-weight:700;color:var(--ink);padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+.fs-t tbody td{padding:12px 14px;border-bottom:1px solid var(--line);color:var(--body);line-height:1.6}
+.fsum .fbase{margin-top:0}
+@media(max-width:860px){.fs-st{grid-template-columns:minmax(0,1fr);gap:16px}.fs-h b{font-size:32px}.fs-t tbody th{width:auto;white-space:normal}}
+@media(max-width:600px){.fs-t thead{display:none}.fs-t tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.fs-t tbody th,.fs-t tbody td{display:block;border:0;padding:2px 4px}.fs-t tbody th{font-size:13.5px}}
+.fsum .fs-t tbody th{font-size:14.5px;letter-spacing:-.01em;text-transform:none;line-height:1.6;color:var(--ink);background:none}
+.fsum .fs-t tbody td{font-size:14.5px}
+.fs-st{align-items:start}
+.fs-h{position:sticky;top:80px}
+@media(max-width:860px){.fs-h{position:static}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -518,22 +539,7 @@ a.usr:hover .usl{color:var(--ink);text-decoration:underline;text-underline-offse
 <p class="verdict">문제는 제품이 아니라 '연결'입니다. 원장·병원·영상에는 이미 관심이 모여 있지만 그 관심이 브랜드로 이어지지 않고, 고객이 도착하는 메인과 상세페이지에도 고객을 설득할 내용이 부족합니다.</p>
 <h3 style="margin-top:40px">이 리포트 읽는 법</h3>
 <p>고객은 <b>보고(노출) → 들어오고(유입) → 산다(전환)</b>의 세 단계를 거칩니다. 세 단계 모두에 공통으로 필요한 것이 <b>브랜드 아이덴티티</b>(어디서 만나도 같은 색·글꼴·말)입니다. 아이덴티티가 일관되지 않으면 세 단계 모두에서 고객이 계속 빠져나갑니다. 그래서 아이덴티티 문제를 가장 먼저 해결해야 하고, 그다음이 노출 → 유입 → 전환 순서의 문제입니다. 해결책도 같은 순서입니다.</p>
-
-<figure class="fun" aria-label="브랜드 아이덴티티 위에 노출, 유입, 전환 세 단계가 이어지는 퍼널 도식">
- <div class="fun-row">
-  <a class="fst s1" href="#ch-expose"><div class="fh"><small>1단계</small><b>노출</b><span>알리는 모든 일<br>광고 · 콘텐츠 · 검색 결과</span></div>
-   <div class="track" aria-hidden="true"><i></i><i></i><i class="lk"></i><i></i><i class="lk"></i><i></i><i class="lk"></i><i></i></div>
-   <ul class="leak"><li>브랜드 인스타 팔로워 616명, 릴스 1개</li><li>원장 영상 18만 회, 설명란 링크 0개</li><li>구글에서 'touche 투셰'로 자동 교정</li></ul></a>
-  <a class="fst s2" href="#ch-inflow"><div class="fh"><small>2단계</small><b>유입</b><span>들어와서 만나는 곳<br>자사몰 · 피드 · 블로그 · 영상</span></div>
-   <div class="track" aria-hidden="true"><i></i><i class="lk"></i><i></i><i class="lk"></i><i></i><i class="lk"></i></div>
-   <ul class="leak"><li>지난 팝업이 첫 화면을 막음</li><li>메인에 브랜드 약속·창업 이야기 없음</li><li>블로그 101편 중 투셰아 글 1편</li></ul></a>
-  <a class="fst s3" href="#ch-convert"><div class="fh"><small>3단계</small><b>전환</b><span>사는 순간<br>자사몰 · 상세페이지</span></div>
-   <div class="track" aria-hidden="true"><i></i><i class="lk"></i><i></i><i class="ok"></i></div>
-   <ul class="leak"><li>토너·크림 구매평 0개</li><li>상세페이지의 근거 표기가 서로 다름, 규제 검토 문구 23건</li><li>권하는 루틴을 세트로 살 수 없음</li></ul></a>
- </div>
- <a class="fbase" href="#ch-identity"><small>기본 · 모든 단계의 바닥</small><b>브랜드 아이덴티티</b><span>색·톤 · 서체 · 메시지 · 이름이 채널마다 다름</span></a>
- <figcaption>점은 고객의 흐름을 나타낸 개념 그림이며 실측 전환율이 아닙니다. 아래로 떨어지는 점이 각 단계에서 빠져나가는 고객입니다. 단계를 누르면 해당 진단으로 이동합니다.</figcaption>
-</figure>
+<figure class="fsum" aria-label="노출, 유입, 전환 단계별 문제 요약표"><div class="fs-st"><a class="fs-h" href="#ch-expose"><small>1단계</small><b>노출</b><span>알리는 모든 일<br>광고 · 콘텐츠 · 검색 결과</span><em>진단 보기 →</em></a><table class="fs-t"><thead><tr><th scope="col">항목</th><th scope="col">문제점</th></tr></thead><tbody><tr><th scope="row">인스타그램</th><td>팔로워 616명. 영상(릴스)이 31개 중 1개뿐이라 팔로워가 아닌 사람에게는 거의 노출되지 않음</td></tr><tr><th scope="row">유튜브</th><td>원장 휴먼스토리 영상이 7일 18만 회 조회됐지만, 설명란에 투셰아 소개·링크가 없음</td></tr><tr><th scope="row">페이스북 · 메타 광고</th><td>공식 페이지가 없음. 자사몰에 광고 추적 장치(픽셀)만 설치돼 있음</td></tr><tr><th scope="row">네이버 검색</th><td>브랜드 소개 영역 없이 가격비교 상품 3개만 나오고, 연관검색어에 '투셰아 뜻'이 뜸</td></tr><tr><th scope="row">구글 검색</th><td>'touchea 투셰아'를 검색하면 'touche 투셰'로 자동 교정되고, 공식몰이 첫 화면에 없음</td></tr><tr><th scope="row">AI 검색</th><td>검색 최적화 점수 42점. 제품 설명이 모두 이미지 속 글자라 AI가 읽을 수 있는 글이 없음</td></tr><tr><th scope="row">뷰티 플랫폼</th><td>글로우픽에 마스크 1개·리뷰 1개. 고객이 제품을 고르는 화해·올리브영 랭킹에 없음</td></tr><tr><th scope="row">체험단 · 협찬</th><td>9월 마스크 체험단과 협찬 영상이 자사몰 리뷰나 검색 노출로 이어지지 않음</td></tr><tr><th scope="row">원장 인물 자산</th><td>의료인 광고 제한의 직접 대상인데 '피부과 1위'·'처방' 같은 위험 표현이 쓰이고 있음</td></tr></tbody></table></div><div class="fs-st"><a class="fs-h" href="#ch-inflow"><small>2단계</small><b>유입</b><span>들어와서 만나는 곳<br>자사몰 · 피드 · 블로그 · 영상</span><em>진단 보기 →</em></a><table class="fs-t"><thead><tr><th scope="col">항목</th><th scope="col">문제점</th></tr></thead><tbody><tr><th scope="row">자사몰 메인</th><td>기간이 지난 방송 팝업이 첫 화면을 가림. 브랜드 약속·창업 이야기·근거 섹션이 없고, 미완성 링크 6개가 남아 있음</td></tr><tr><th scope="row">자사몰 디자인</th><td>색·서체·배지에 통일된 규칙이 없고, 하단 정보(푸터)는 글자 대비가 낮아 읽을 수 없음</td></tr><tr><th scope="row">자사몰 메뉴 · 사용성</th><td>메뉴에서 제품 종류나 피부 고민으로 고를 수 없고, 로딩 중 화면이 크게 밀림</td></tr><tr><th scope="row">인스타그램 피드</th><td>게시물의 약 97%에 대표가 등장하지 않고, 캡션은 영어 슬로건과 브랜드 3인칭으로 시작함</td></tr><tr><th scope="row">원장 블로그</th><td>101편 중 투셰아 글은 1편. 영상을 보고 들어온 사람이 읽는 글에도 투셰아 링크가 없음</td></tr><tr><th scope="row">유튜브 영상</th><td>영상을 본 사람이 투셰아로 갈 수 있는 길은 자사몰 팝업 하나뿐임</td></tr><tr><th scope="row">병원</th><td>병원에서 제품을 써 본 고객을 자사몰 첫 구매로 이어 주는 키트·QR·쿠폰이 없음</td></tr></tbody></table></div><div class="fs-st"><a class="fs-h" href="#ch-convert"><small>3단계</small><b>전환</b><span>사는 순간<br>자사몰 · 상세페이지</span><em>진단 보기 →</em></a><table class="fs-t"><thead><tr><th scope="col">항목</th><th scope="col">문제점</th></tr></thead><tbody><tr><th scope="row">자사몰 상품 구성</th><td>상세페이지마다 토너→마스크→크림 루틴을 권하지만, 세트 상품과 묶음 할인이 없음</td></tr><tr><th scope="row">구매평 · 문의</th><td>구매평은 마스크 14개, 토너·크림 0개. 세 상품 모두 문의(Q&amp;A) 0개</td></tr><tr><th scope="row">구매 화면</th><td>상세 상단에 별점·리뷰 수가 없고, 모바일에서는 채팅 버튼이 구매 버튼을 가림</td></tr><tr><th scope="row">상세페이지 공통</th><td>세 페이지 모두 고객의 고민이 아니라 성분 설명으로 시작하고, 본문 글자가 이미지 안에 있어 모바일에서 읽기 어려움</td></tr><tr><th scope="row">증거 자료</th><td>토너 상세에 크림의 시험 성적서가 들어가 있고, 크림의 '정제수 ZERO'가 전성분 표기와 맞지 않음</td></tr><tr><th scope="row">표현 규제</th><td>규제 검토가 필요한 문구가 23건 있음</td></tr><tr><th scope="row">상세 ① 마스크</th><td>첫 화면이 로딩 바이고, 페이지에 고객이 한 번도 등장하지 않음</td></tr><tr><th scope="row">상세 ② 토너 · ③ 크림</th><td>토너는 유일한 차별점이 10번째 장면에야 나오고, 크림은 37,000원이라는 가격을 납득시킬 근거가 없음</td></tr></tbody></table></div><a class="fbase" href="#ch-identity"><small>기본 · 모든 단계에 공통</small><b>브랜드 아이덴티티</b><span>색·톤 · 서체 · 메시지 · 이름이 채널마다 다름</span></a></figure>
 <div class="big3">
   <div><b>① 규제 위험 문구가 먼저 보인다</b>상세페이지·메인 리뷰·인스타 캡션·원장 블로그에 '피부과 1위', '처방', '재생', '청담안즈피부과에서도 사용하는', 가운 입은 원장 사진(DOCTOR'S SAY), 블로그 출시글의 '투셰아 외에는 없다'·'병원에서 교체' 등 23건이 있습니다. 원장이라는 인물 자산(IP)을 앞세운 브랜드는 화장품법상 의료인 추천·사용 광고 제한의 직접 대상이라, 같은 문구라도 일반 브랜드보다 위험합니다.</div>
   <div><b>② 찾아온 고객을 설득할 페이지가 없다</b>메인은 시즌 배너 + 상품 3개 + 리뷰 슬라이드가 전부(1,649px). 브랜드 약속·창업 스토리·성분 근거·루틴 세트가 없고, '블로그 글 주소 1~6' 미완성 링크와 빈 페이지 3개가 사이트 지도(sitemap)에 그대로 올라가 있습니다. 첫 화면은 지난 방송 팝업이 가리고, 맨 아래(푸터) 사업자 정보는 글자와 배경의 대비가 1.42 : 1이라 읽히지 않습니다.</div>
