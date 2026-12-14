@@ -453,6 +453,8 @@ h3.ut{margin:0;font-size:26px;line-height:1.35;letter-spacing:-.03em}
 .xref li{margin:0}.xref a{display:flex;gap:10px;align-items:baseline;background:var(--card);padding:12px 14px;text-decoration:none;font-size:14.5px;font-weight:600;color:var(--ink);border-left:3px solid var(--lime)}
 .xref a:hover{background:#fdfdf6}.xref i{font-style:normal;font-size:11px;background:var(--ink);color:#fff;padding:1px 6px;flex:none}
 @media(max-width:600px){.xref{grid-template-columns:minmax(0,1fr)}}
+
+.hkpis{border-top:1px solid var(--ink)}.hkpis .kpis{border-top:0}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -473,7 +475,7 @@ h3.ut{margin:0;font-size:26px;line-height:1.35;letter-spacing:-.03em}
     <p class="sm" style="margin:0 0 8px">A=업계 상위 수준, C=기본만 갖춤, D=구매를 막는 결함 있음</p>
     <div id="score"></div>
    </div></div>
- <div class="hscore" style="padding:0"><div class="eb" style="padding-top:24px">Key numbers</div><div class="kpis">
+ <div class="hkpis"><div class="kpis">
    <div><b>23건</b><span>상세·메인·인스타·블로그의 화장품 광고 규제 검토 필요 문구</span></div>
    <div><b>616명</b><span>브랜드 인스타 팔로워 (원장 1,884 · 병원 1,804)</span></div>
    <div><b>18만 회</b><span>휴먼스토리 원장 영상 7일 조회수, 영상 설명란 브랜드 링크 0개</span></div>
