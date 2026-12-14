@@ -455,6 +455,7 @@ h3.ut{margin:0;font-size:26px;line-height:1.35;letter-spacing:-.03em}
 @media(max-width:600px){.xref{grid-template-columns:minmax(0,1fr)}}
 
 .hkpis{border-top:1px solid var(--ink)}.hkpis .kpis{border-top:0}
+.hscore.hs1{display:block}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -470,7 +471,7 @@ h3.ut{margin:0;font-size:26px;line-height:1.35;letter-spacing:-.03em}
    <p class="lead">같은 진단을 고객이 브랜드를 만나는 순서로 다시 정리했습니다. 먼저 모든 채널의 바닥인 <b>브랜드 아이덴티티</b>를 보고, 그다음 <b>노출 → 유입 → 전환</b> 순서로 고객이 어디서 새는지 짚은 뒤, 같은 순서로 해결책을 정리했습니다.</p>
   </div>
  </div>
- <div class="hscore"><div class="eb">Scorecard</div><div class="score" aria-label="파트별 등급">
+ <div class="hscore hs1"><div class="score" aria-label="파트별 등급">
     <h4>파트별 진단 등급</h4>
     <p class="sm" style="margin:0 0 8px">A=업계 상위 수준, C=기본만 갖춤, D=구매를 막는 결함 있음</p>
     <div id="score"></div>
