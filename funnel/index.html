@@ -535,20 +535,26 @@ a.usr:hover .usl{color:var(--ink);text-decoration:underline;text-underline-offse
 .cols4.g5{grid-template-columns:minmax(0,1fr)}.cols4.g5 .box+.box{border-left:0;border-top:1px solid var(--field)}
 .road.r4{grid-template-columns:repeat(2,minmax(0,1fr))}.pkg{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:560px){.road.r4{grid-template-columns:minmax(0,1fr)}}
+
+.hscore.hs1{display:grid}
+.hmain>div{grid-column:2}
+.hscore .no{font-size:13px;color:var(--sub);letter-spacing:.12em;line-height:1.8}
+.hscore .no b{display:block;font-size:64px;font-weight:200;letter-spacing:-.06em;color:var(--ink);line-height:1}
+@media (max-width:860px){.hmain>div{grid-column:auto}.hscore .no{display:flex;align-items:baseline;gap:10px}.hscore .no b{font-size:44px}}
 </style></head>
 <body>
 <div aria-hidden="true" class="progress"><i></i></div>
 <div class="wrap"><header class="hero" id="top"><div class="in">
 <div class="hbar-c"><span><b>TOUCHÉA</b></span><span class="mid">Brand Diagnosis Report · Nofail Design</span><span>2026.12.12</span></div>
 <div class="hmain">
-<div class="no"><b>D+</b>종합 등급</div>
+
 <div>
 <div class="meta">노페일디자인 브랜드 진단 · 2026년 12월</div>
 <h1>투셰아(Touchéa) <span class="hl">브랜드 종합 진단</span> 리포트</h1>
 <p class="lead">투셰아는 마케팅을 늘리기 전에 <b>브랜드의 기준(브랜드 가이드라인)</b>과 고객이 구매를 결정하는 <b>자사몰 · 상세페이지</b>를 먼저 바로잡아야 합니다. 이 리포트는 문제를 고객이 브랜드를 만나는 순서(아이덴티티 → 노출 → 유입 → 전환)로 진단하고, 해결책은 <b>브랜드 가이드라인 → 자사몰 → 상세페이지 → 마케팅</b>의 우선순위로 정리했습니다.</p>
 </div>
 </div>
-<div class="hscore hs1"><div aria-label="파트별 등급" class="score">
+<div class="hscore hs1"><div class="no"><b>D+</b>종합 등급</div><div aria-label="파트별 등급" class="score">
 <h4>파트별 진단 등급</h4>
 <p class="sm" style="margin:0 0 8px">A=업계 상위 수준, C=기본만 갖춤, D=구매를 막는 결함 있음</p>
 <div id="score"></div>
